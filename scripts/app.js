@@ -69,13 +69,14 @@ pricingMin.addEventListener("click", () => {
 // Filter menu items by selected category
 foodListItems.forEach((foodListItem) => {
   foodListItem.addEventListener("click", function () {
-    document
-      .querySelector(".food-list__item--active")
-      .classList.remove("food-list__item--active");
+    const previousItem = document.querySelector(".food-list__item--active");
+    previousItem.classList.remove("food-list__item--active");
+    previousItem.setAttribute("aria-pressed", "false");
     document
       .querySelector(".menu-food--show")
       .classList.remove("menu-food--show");
     foodListItem.classList.add("food-list__item--active");
+    foodListItem.setAttribute("aria-pressed", "true");
     let contentId = foodListItem.getAttribute("data-content-id");
     document.querySelector(contentId).classList.add("menu-food--show");
 

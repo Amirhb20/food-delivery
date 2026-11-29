@@ -69,6 +69,24 @@ input {
   border: none;
   outline: none;
 }
+a:focus-visible,
+button:focus-visible {
+  outline: 0.3rem solid var(--text--color);
+  outline-offset: 0.2rem;
+}
+/* clears the browser's button look; each class adds its own style below */
+.pricing-icon__plus,
+.pricing-icon__min,
+.pricing-order__now,
+.food-list__item,
+.food-price__icon,
+.sale-box__order {
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
 
 /* header */
 /*
@@ -314,6 +332,8 @@ input {
   position: relative;
 }
 .pricing-icon__plus {
+  display: flex;
+  border-radius: 50%;
   cursor: pointer;
 }
 .pricing-order__number {
@@ -326,6 +346,8 @@ input {
   margin: 0 1rem;
 }
 .pricing-icon__min {
+  display: flex;
+  border-radius: 50%;
   cursor: pointer;
 }
 .pricing-order__now {
@@ -590,8 +612,8 @@ input {
   transition: box-shadow 0.2s ease-in;
 }
 .menu-search__wrapper:focus-within {
-  -webkit-box-shadow: 0 0 0 0.2rem var(--secendary--color);
-  box-shadow: 0 0 0 0.2rem var(--secendary--color);
+  -webkit-box-shadow: 0 0 0 0.2rem var(--primaray-color);
+  box-shadow: 0 0 0 0.2rem var(--primaray-color);
 }
 .menu-search__icon {
   -ms-flex-negative: 0;
@@ -927,6 +949,10 @@ input {
   outline: none;
   background-color: transparent;
 }
+.contact-box__input:focus-visible {
+  outline: 0.2rem solid var(--text--color);
+  outline-offset: 0.4rem;
+}
 .contact-box__input::-webkit-input-placeholder {
   color: #504f4f;
   font-family: "Poppins";
@@ -949,7 +975,6 @@ input {
 }
 .contact-box__buttom {
   border: none;
-  outline: none;
   background-color: #ffeae6;
   font-family: "Poppins Medium";
   border-radius: 5rem;

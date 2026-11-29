@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>food delivery</title>
+    <title>Food Delivery</title>
     <link rel="icon" type="image/png" href="./images/logo-site.png" />
     <link rel="stylesheet" href="styles/app.css" />
     <link rel="stylesheet" href="styles/responsive.css" />
@@ -23,12 +23,11 @@
               />
             </div>
             <ul class="menu-list" id="main-menu">
-              <li data-section="homepage" class="menu-list__item  menu-list__item--active">
-                <a
-                  href="#"
-                  class="menu-list__item__link"
-                  >Homepage</a
-                >
+              <li
+                data-section="homepage"
+                class="menu-list__item menu-list__item--active"
+              >
+                <a href="#" class="menu-list__item__link">Homepage</a>
               </li>
               <li data-section="menu" class="menu-list__item">
                 <a href="#" class="menu-list__item__link">Menu</a>
@@ -45,8 +44,16 @@
             </ul>
           </div>
           <div class="nav-btn">
-            <a href="auth.html?form=signup" class="nav-btn__link nav-btn__link--sign">Sign up</a>
-            <a href="auth.html?form=login" class="nav-btn__link nav-btn__link--log">Log in</a>
+            <a
+              href="auth.html?form=signup"
+              class="nav-btn__link nav-btn__link--sign"
+              >Sign up</a
+            >
+            <a
+              href="auth.html?form=login"
+              class="nav-btn__link nav-btn__link--log"
+              >Log in</a
+            >
           </div>
           <button
             type="button"
@@ -78,47 +85,62 @@
                   </p>
                   <div class="pricing-order">
                     <div class="pricing-order__numbers">
-                      <svg
-                        width="24"
-                        height="24"
+                      <button
+                        type="button"
                         class="pricing-icon__plus"
-                        viewBox="0 0 24 24"
-                        fill="none"
+                        aria-label="Increase quantity"
                       >
-                        <path
-                          d="M12 5V19"
-                          stroke="#7D7C7C"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        />
-                        <path
-                          d="M5 12H19"
-                          stroke="#7D7C7C"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        />
-                      </svg>
-                      <span class="pricing-order__number">0</span>
-                      <svg
-                        width="24"
-                        height="24"
+                        <svg
+                          aria-hidden="true"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            d="M12 5V19"
+                            stroke="#7D7C7C"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M5 12H19"
+                            stroke="#7D7C7C"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </button>
+                      <span class="pricing-order__number" aria-live="polite"
+                        >0</span
+                      >
+                      <button
+                        type="button"
                         class="pricing-icon__min"
-                        viewBox="0 0 24 24"
-                        fill="none"
+                        aria-label="Decrease quantity"
                       >
-                        <path
-                          d="M5 12H19"
-                          stroke="#7D7C7C"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        />
-                      </svg>
+                        <svg
+                          aria-hidden="true"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            d="M5 12H19"
+                            stroke="#7D7C7C"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </button>
                     </div>
-                    <div class="pricing-order__now">
+                    <button type="button" class="pricing-order__now">
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         class="pricing-icon__shopping"
@@ -142,8 +164,8 @@
                           fill="#323232"
                         />
                       </svg>
-                      <p class="pricing-order__now__title">Order now</p>
-                    </div>
+                      <span class="pricing-order__now__title">Order now</span>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -186,104 +208,180 @@
         <div class="container">
           <h2 class="section-title">Menu</h2>
           <div class="menu-search">
-            <label for="menu-search-input" class="menu-search__label">Search menu</label>
+            <label for="menu-search-input" class="menu-search__label"
+              >Search menu</label
+            >
             <div class="menu-search__wrapper">
-              <svg class="menu-search__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M11 4a7 7 0 1 0 0 14A7 7 0 0 0 11 4Zm-9 7a9 9 0 1 1 16.32 5.906l3.387 3.387a1 1 0 0 1-1.414 1.414l-3.387-3.387A9 9 0 0 1 2 11Z" fill="#7d7c7c"/>
+              <svg
+                class="menu-search__icon"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M11 4a7 7 0 1 0 0 14A7 7 0 0 0 11 4Zm-9 7a9 9 0 1 1 16.32 5.906l3.387 3.387a1 1 0 0 1-1.414 1.414l-3.387-3.387A9 9 0 0 1 2 11Z"
+                  fill="#7d7c7c"
+                />
               </svg>
               <input
                 type="search"
                 id="menu-search-input"
                 class="menu-search__input"
-                placeholder="Search food and drinks..."
+                placeholder="Search food and drinks…"
                 autocomplete="off"
               />
             </div>
           </div>
           <ul class="food-list">
-            <li
-              class="food-list__item food-list__item--active"
-              data-content-id="#Bestseller"
-            >
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path
-                  fill-rule="evenodd"
-                  clip-rule="evenodd"
-                  d="M13.2193 2.60795C12.607 1.80052 11.3932 1.80052 10.781 2.60795L9.40692 4.42007C9.18858 4.70802 8.83187 4.85577 8.47387 4.80655L6.22093 4.49678C5.21707 4.35876 4.35876 5.21707 4.49678 6.22092L4.80655 8.47387C4.85577 8.83187 4.70802 9.18858 4.42007 9.40692L2.60795 10.781C1.80052 11.3932 1.80052 12.607 2.60795 13.2193L4.42007 14.5933C4.70802 14.8116 4.85577 15.1683 4.80655 15.5263L4.49678 17.7793C4.35876 18.7831 5.21707 19.6415 6.22092 19.5034L8.47387 19.1937C8.83187 19.1444 9.18858 19.2922 9.40691 19.5801L10.781 21.3923C11.3932 22.1997 12.607 22.1997 13.2193 21.3923L14.5933 19.5801C14.8116 19.2922 15.1683 19.1444 15.5263 19.1937L17.7793 19.5034C18.7831 19.6415 19.6415 18.7831 19.5034 17.7793L19.1937 15.5263C19.1444 15.1683 19.2922 14.8116 19.5801 14.5933L21.3923 13.2193C22.1997 12.607 22.1997 11.3932 21.3923 10.781L19.5801 9.40692C19.2922 9.18858 19.1444 8.83187 19.1937 8.47387L19.5034 6.22092C19.6415 5.21707 18.7831 4.35876 17.7793 4.49678L15.5263 4.80655C15.1683 4.85577 14.8116 4.70802 14.5933 4.42007L13.2193 2.60795ZM14.7071 9.2929C14.3166 8.90237 13.6834 8.90237 13.2929 9.2929L9.29289 13.2929C8.90237 13.6834 8.90237 14.3166 9.29289 14.7071C9.68342 15.0976 10.3166 15.0976 10.7071 14.7071L14.7071 10.7071C15.0976 10.3166 15.0976 9.68342 14.7071 9.2929ZM10 11C9.44772 11 9 10.5523 9 10C9 9.44772 9.44772 9 10 9C10.5523 9 11 9.44772 11 10C11 10.5523 10.5523 11 10 11ZM14 15C14.5523 15 15 14.5523 15 14C15 13.4477 14.5523 13 14 13C13.4477 13 13 13.4477 13 14C13 14.5523 13.4477 15 14 15Z"
-                  fill="#323232"
-                />
-              </svg>
-              <span class="food-list__item--text">Best seller</span>
+            <li>
+              <button
+                type="button"
+                class="food-list__item food-list__item--active"
+                data-content-id="#Bestseller"
+                aria-pressed="true"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M13.2193 2.60795C12.607 1.80052 11.3932 1.80052 10.781 2.60795L9.40692 4.42007C9.18858 4.70802 8.83187 4.85577 8.47387 4.80655L6.22093 4.49678C5.21707 4.35876 4.35876 5.21707 4.49678 6.22092L4.80655 8.47387C4.85577 8.83187 4.70802 9.18858 4.42007 9.40692L2.60795 10.781C1.80052 11.3932 1.80052 12.607 2.60795 13.2193L4.42007 14.5933C4.70802 14.8116 4.85577 15.1683 4.80655 15.5263L4.49678 17.7793C4.35876 18.7831 5.21707 19.6415 6.22092 19.5034L8.47387 19.1937C8.83187 19.1444 9.18858 19.2922 9.40691 19.5801L10.781 21.3923C11.3932 22.1997 12.607 22.1997 13.2193 21.3923L14.5933 19.5801C14.8116 19.2922 15.1683 19.1444 15.5263 19.1937L17.7793 19.5034C18.7831 19.6415 19.6415 18.7831 19.5034 17.7793L19.1937 15.5263C19.1444 15.1683 19.2922 14.8116 19.5801 14.5933L21.3923 13.2193C22.1997 12.607 22.1997 11.3932 21.3923 10.781L19.5801 9.40692C19.2922 9.18858 19.1444 8.83187 19.1937 8.47387L19.5034 6.22092C19.6415 5.21707 18.7831 4.35876 17.7793 4.49678L15.5263 4.80655C15.1683 4.85577 14.8116 4.70802 14.5933 4.42007L13.2193 2.60795ZM14.7071 9.2929C14.3166 8.90237 13.6834 8.90237 13.2929 9.2929L9.29289 13.2929C8.90237 13.6834 8.90237 14.3166 9.29289 14.7071C9.68342 15.0976 10.3166 15.0976 10.7071 14.7071L14.7071 10.7071C15.0976 10.3166 15.0976 9.68342 14.7071 9.2929ZM10 11C9.44772 11 9 10.5523 9 10C9 9.44772 9.44772 9 10 9C10.5523 9 11 9.44772 11 10C11 10.5523 10.5523 11 10 11ZM14 15C14.5523 15 15 14.5523 15 14C15 13.4477 14.5523 13 14 13C13.4477 13 13 13.4477 13 14C13 14.5523 13.4477 15 14 15Z"
+                    fill="#323232"
+                  />
+                </svg>
+                <span class="food-list__item--text">Best seller</span>
+              </button>
             </li>
-            <li class="food-list__item" data-content-id="#hamberger">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M2 14C2 13.4477 2.44772 13 3 13H21C21.5523 13 22 13.4477 22 14C22 14.5523 21.5523 15 21 15H3C2.44772 15 2 14.5523 2 14Z"
-                  fill="#504F4F"
-                />
-                <path
-                  fill-rule="evenodd"
-                  clip-rule="evenodd"
-                  d="M3 10C3 6.68629 5.68629 4 9 4H15C18.3137 4 21 6.68629 21 10C21 10.5523 20.5523 11 20 11H4C3.44772 11 3 10.5523 3 10ZM9 8C9 8.55228 8.55228 9 8 9C7.44772 9 7 8.55228 7 8C7 7.44772 7.44772 7 8 7C8.55228 7 9 7.44772 9 8ZM12 9C12.5523 9 13 8.55228 13 8C13 7.44772 12.5523 7 12 7C11.4477 7 11 7.44772 11 8C11 8.55228 11.4477 9 12 9ZM17 8C17 8.55228 16.5523 9 16 9C15.4477 9 15 8.55228 15 8C15 7.44772 15.4477 7 16 7C16.5523 7 17 7.44772 17 8Z"
-                  fill="#504F4F"
-                />
-                <path
-                  d="M21 18C21 19.1046 20.1046 20 19 20H5C3.89543 20 3 19.1046 3 18C3 17.4477 3.44772 17 4 17H20C20.5523 17 21 17.4477 21 18Z"
-                  fill="#504F4F"
-                />
-              </svg>
-              <span class="food-list__item--text">Hamberger</span>
+            <li>
+              <button
+                type="button"
+                class="food-list__item"
+                data-content-id="#hamberger"
+                aria-pressed="false"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M2 14C2 13.4477 2.44772 13 3 13H21C21.5523 13 22 13.4477 22 14C22 14.5523 21.5523 15 21 15H3C2.44772 15 2 14.5523 2 14Z"
+                    fill="#504F4F"
+                  />
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M3 10C3 6.68629 5.68629 4 9 4H15C18.3137 4 21 6.68629 21 10C21 10.5523 20.5523 11 20 11H4C3.44772 11 3 10.5523 3 10ZM9 8C9 8.55228 8.55228 9 8 9C7.44772 9 7 8.55228 7 8C7 7.44772 7.44772 7 8 7C8.55228 7 9 7.44772 9 8ZM12 9C12.5523 9 13 8.55228 13 8C13 7.44772 12.5523 7 12 7C11.4477 7 11 7.44772 11 8C11 8.55228 11.4477 9 12 9ZM17 8C17 8.55228 16.5523 9 16 9C15.4477 9 15 8.55228 15 8C15 7.44772 15.4477 7 16 7C16.5523 7 17 7.44772 17 8Z"
+                    fill="#504F4F"
+                  />
+                  <path
+                    d="M21 18C21 19.1046 20.1046 20 19 20H5C3.89543 20 3 19.1046 3 18C3 17.4477 3.44772 17 4 17H20C20.5523 17 21 17.4477 21 18Z"
+                    fill="#504F4F"
+                  />
+                </svg>
+                <span class="food-list__item--text">Hamburger</span>
+              </button>
             </li>
-            <li class="food-list__item" data-content-id="#drink">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M2 19C2 18.4477 2.44772 18 3 18H17C17.5523 18 18 18.4477 18 19C18 19.5523 17.5523 20 17 20H3C2.44772 20 2 19.5523 2 19Z"
-                  fill="#504F4F"
-                />
-                <path
-                  fill-rule="evenodd"
-                  clip-rule="evenodd"
-                  d="M4 4C2.89543 4 2 4.89543 2 6V8C2 12.4183 5.58172 16 10 16C12.5264 16 14.7793 14.8289 16.2454 13H18.5C20.433 13 22 11.433 22 9.5C22 7.567 20.433 6 18.5 6H18C18 4.89543 17.1046 4 16 4H4ZM18 8C18 9.0609 17.7935 10.0736 17.4185 11H18.5C19.3284 11 20 10.3284 20 9.5C20 8.67157 19.3284 8 18.5 8H18Z"
-                  fill="#504F4F"
-                />
-              </svg>
-              <span class="food-list__item--text">Drink</span>
+            <li>
+              <button
+                type="button"
+                class="food-list__item"
+                data-content-id="#drink"
+                aria-pressed="false"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M2 19C2 18.4477 2.44772 18 3 18H17C17.5523 18 18 18.4477 18 19C18 19.5523 17.5523 20 17 20H3C2.44772 20 2 19.5523 2 19Z"
+                    fill="#504F4F"
+                  />
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M4 4C2.89543 4 2 4.89543 2 6V8C2 12.4183 5.58172 16 10 16C12.5264 16 14.7793 14.8289 16.2454 13H18.5C20.433 13 22 11.433 22 9.5C22 7.567 20.433 6 18.5 6H18C18 4.89543 17.1046 4 16 4H4ZM18 8C18 9.0609 17.7935 10.0736 17.4185 11H18.5C19.3284 11 20 10.3284 20 9.5C20 8.67157 19.3284 8 18.5 8H18Z"
+                    fill="#504F4F"
+                  />
+                </svg>
+                <span class="food-list__item--text">Drink</span>
+              </button>
             </li>
-            <li class="food-list__item" data-content-id="#dessert">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M7.50668 15.3511C7.26153 14.6974 7.74481 14 8.44301 14H15.557C16.2552 14 16.7385 14.6974 16.4933 15.3511L14.7023 20.1273C14.2799 21.2538 13.203 22 12 22C10.797 22 9.72017 21.2538 9.29777 20.1273L7.50668 15.3511Z"
-                  fill="#504F4F"
-                />
-                <path
-                  fill-rule="evenodd"
-                  clip-rule="evenodd"
-                  d="M16.9754 6.5007C17.0026 6.7755 17.2239 7 17.5 7C18.8807 7 20 8.11929 20 9.5C20 10.8807 18.8807 12 17.5 12H12H6.5C5.11929 12 4 10.8807 4 9.5C4 8.11929 5.11929 7 6.5 7C6.77614 7 6.99737 6.7755 7.02462 6.5007C7.27516 3.9737 9.40709 2 12 2C14.5929 2 16.7248 3.9737 16.9754 6.5007Z"
-                  fill="#504F4F"
-                />
-              </svg>
-              <span class="food-list__item--text">Dessert</span>
+            <li>
+              <button
+                type="button"
+                class="food-list__item"
+                data-content-id="#dessert"
+                aria-pressed="false"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M7.50668 15.3511C7.26153 14.6974 7.74481 14 8.44301 14H15.557C16.2552 14 16.7385 14.6974 16.4933 15.3511L14.7023 20.1273C14.2799 21.2538 13.203 22 12 22C10.797 22 9.72017 21.2538 9.29777 20.1273L7.50668 15.3511Z"
+                    fill="#504F4F"
+                  />
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M16.9754 6.5007C17.0026 6.7755 17.2239 7 17.5 7C18.8807 7 20 8.11929 20 9.5C20 10.8807 18.8807 12 17.5 12H12H6.5C5.11929 12 4 10.8807 4 9.5C4 8.11929 5.11929 7 6.5 7C6.77614 7 6.99737 6.7755 7.02462 6.5007C7.27516 3.9737 9.40709 2 12 2C14.5929 2 16.7248 3.9737 16.9754 6.5007Z"
+                    fill="#504F4F"
+                  />
+                </svg>
+                <span class="food-list__item--text">Dessert</span>
+              </button>
             </li>
-            <li class="food-list__item" data-content-id="#Friedchicken">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M3 17.8C3 17.3582 3.35817 17 3.8 17H20.2C20.6418 17 21 17.3582 21 17.8C21 19.5673 19.5673 21 17.8 21H6.2C4.43269 21 3 19.5673 3 17.8Z"
-                  fill="#504F4F"
-                />
-                <path
-                  fill-rule="evenodd"
-                  clip-rule="evenodd"
-                  d="M3.8 17C3.35817 17 3 17.3582 3 17.8C3 19.5673 4.43269 21 6.2 21H17.8C19.5673 21 21 19.5673 21 17.8C21 17.3582 20.6418 17 20.2 17H3.8Z"
-                  fill="#504F4F"
-                />
-                <path
-                  fill-rule="evenodd"
-                  clip-rule="evenodd"
-                  d="M14.6785 7.35254C14.8842 6.94614 15 6.4866 15 6C15 4.34315 13.6569 3 12 3C10.3431 3 9 4.34315 9 6C9 6.4866 9.11585 6.94614 9.32147 7.35254C6.23647 8.32706 4 11.2119 4 14.619C4 14.8294 4.17056 15 4.38095 15H19.619C19.8294 15 20 14.8294 20 14.619C20 11.2119 17.7635 8.32706 14.6785 7.35254ZM13 6C13 6.55228 12.5523 7 12 7C11.4477 7 11 6.55228 11 6C11 5.44772 11.4477 5 12 5C12.5523 5 13 5.44772 13 6Z"
-                  fill="#504F4F"
-                />
-              </svg>
-              <span class="food-list__item--text">Fried chicken</span>
+            <li>
+              <button
+                type="button"
+                class="food-list__item"
+                data-content-id="#Friedchicken"
+                aria-pressed="false"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M3 17.8C3 17.3582 3.35817 17 3.8 17H20.2C20.6418 17 21 17.3582 21 17.8C21 19.5673 19.5673 21 17.8 21H6.2C4.43269 21 3 19.5673 3 17.8Z"
+                    fill="#504F4F"
+                  />
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M3.8 17C3.35817 17 3 17.3582 3 17.8C3 19.5673 4.43269 21 6.2 21H17.8C19.5673 21 21 19.5673 21 17.8C21 17.3582 20.6418 17 20.2 17H3.8Z"
+                    fill="#504F4F"
+                  />
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M14.6785 7.35254C14.8842 6.94614 15 6.4866 15 6C15 4.34315 13.6569 3 12 3C10.3431 3 9 4.34315 9 6C9 6.4866 9.11585 6.94614 9.32147 7.35254C6.23647 8.32706 4 11.2119 4 14.619C4 14.8294 4.17056 15 4.38095 15H19.619C19.8294 15 20 14.8294 20 14.619C20 11.2119 17.7635 8.32706 14.6785 7.35254ZM13 6C13 6.55228 12.5523 7 12 7C11.4477 7 11 6.55228 11 6C11 5.44772 11.4477 5 12 5C12.5523 5 13 5.44772 13 6Z"
+                    fill="#504F4F"
+                  />
+                </svg>
+                <span class="food-list__item--text">Fried chicken</span>
+              </button>
             </li>
           </ul>
           <div class="menu-food menu-food--show" id="Bestseller">
@@ -294,7 +392,7 @@
                     <img
                       src="./images/Hamberher-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Cheese Beef Hamburger"
                       loading="lazy"
                     />
                   </div>
@@ -363,9 +461,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.39$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.39</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Cheese Beef Hamburger"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -388,7 +491,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -398,7 +501,7 @@
                     <img
                       src="./images/Combo-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Combo funny"
                       loading="lazy"
                     />
                   </div>
@@ -467,9 +570,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">10.3$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$10.30</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Combo funny"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -492,7 +600,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                   <img
                     src="./images/sale-menu.png"
@@ -507,7 +615,7 @@
                     <img
                       src="./images/chicken-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Chicken with Spicy Sauce"
                       loading="lazy"
                     />
                   </div>
@@ -578,9 +686,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">7.2$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$7.20</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Chicken with Spicy Sauce"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -603,7 +716,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -613,7 +726,7 @@
                     <img
                       src="./images/Salad-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Salad mixed vinegar"
                       loading="lazy"
                     />
                   </div>
@@ -680,9 +793,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.4$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.40</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Salad mixed vinegar"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -705,7 +823,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                   <img
                     src="./images/sale-menu.png"
@@ -720,7 +838,7 @@
                     <img
                       src="./images/burger-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Chicken burger"
                       loading="lazy"
                     />
                   </div>
@@ -787,9 +905,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.39$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.39</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Chicken burger"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -812,7 +935,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -822,7 +945,7 @@
                     <img
                       src="./images/lipton-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Lipton"
                       loading="lazy"
                     />
                   </div>
@@ -888,9 +1011,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.39$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.39</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Lipton"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -913,7 +1041,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                   <img
                     src="./images/sale-menu.png"
@@ -932,7 +1060,7 @@
                     <img
                       src="./images/Hamberher-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Cheese Beef Hamburger"
                     />
                   </div>
                   <div class="food-content">
@@ -1000,9 +1128,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.39$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.39</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Cheese Beef Hamburger"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -1025,7 +1158,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -1035,7 +1168,7 @@
                     <img
                       src="./images/burger-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Chicken burger"
                     />
                   </div>
                   <div class="food-content">
@@ -1101,9 +1234,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.39$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.39</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Chicken burger"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -1126,7 +1264,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -1140,7 +1278,7 @@
                     <img
                       src="./images/lipton-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Lipton"
                     />
                   </div>
                   <div class="food-content">
@@ -1205,9 +1343,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.39$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.39</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Lipton"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -1230,7 +1373,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                   <img
                     src="./images/sale-menu.png"
@@ -1249,7 +1392,7 @@
                     <img
                       src="./images/Salad-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Salad mixed vinegar"
                     />
                   </div>
                   <div class="food-content">
@@ -1315,9 +1458,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">5.4$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$5.40</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Salad mixed vinegar"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -1340,7 +1488,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                   <img
                     src="./images/sale-menu.png"
@@ -1359,7 +1507,7 @@
                     <img
                       src="./images/Combo-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Combo funny"
                     />
                   </div>
                   <div class="food-content">
@@ -1427,9 +1575,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">10.3$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$10.30</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Combo funny"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -1452,7 +1605,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                   <img
                     src="./images/sale-menu.png"
@@ -1467,7 +1620,7 @@
                     <img
                       src="./images/chicken-menu.png"
                       class="food-card__img"
-                      alt="Hamberger"
+                      alt="Chicken with Spicy Sauce"
                     />
                   </div>
                   <div class="food-content">
@@ -1537,9 +1690,14 @@
                     </div>
                   </div>
                   <div class="food-price">
-                    <p class="food-price__text">7.2$</p>
-                    <div class="food-price__icon">
+                    <p class="food-price__text">$7.20</p>
+                    <button
+                      type="button"
+                      class="food-price__icon"
+                      aria-label="Order Chicken with Spicy Sauce"
+                    >
                       <svg
+                        aria-hidden="true"
                         width="24"
                         height="24"
                         viewBox="0 0 24 24"
@@ -1562,7 +1720,7 @@
                           fill="#ffeae6"
                         />
                       </svg>
-                    </div>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -1593,11 +1751,16 @@
                     buy 1 funny combo get 1 coca cola
                   </p>
                   <div class="sale-box__price">
-                    <span class="sale-box__price--offer">10.3$</span>
-                    <span class="sale-box__price--now">10.3$</span>
+                    <span class="sale-box__price--offer">$12.30</span>
+                    <span class="sale-box__price--now">$10.30</span>
                   </div>
-                  <div class="sale-box__order">
+                  <button
+                    type="button"
+                    class="sale-box__order"
+                    aria-label="Order now: Combo funny"
+                  >
                     <svg
+                      aria-hidden="true"
                       width="24"
                       class="sale-box__order--icon"
                       height="24"
@@ -1622,11 +1785,11 @@
                       />
                     </svg>
                     <span class="sale-box__order--now">Order now</span>
-                  </div>
+                  </button>
                   <img
                     src="./images/Combo-menu.png"
                     class="sale-box__img"
-                    alt="Combo"
+                    alt="Combo funny"
                   />
                 </div>
               </div>
@@ -1637,11 +1800,21 @@
                   <h5 class="sale-box__head">Fast food</h5>
                   <h3 class="sale-box__title">Salad mixed vinegar</h3>
                   <div class="sale-box__price">
-                    <span class="sale-box__price--offer">10.3$</span>
-                    <span class="sale-box__price--now">3.4$</span>
+                    <span class="sale-box__price--offer">$10.30</span>
+                    <span class="sale-box__price--now">$5.40</span>
                   </div>
-                  <div class="sale-box__order">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <button
+                    type="button"
+                    class="sale-box__order"
+                    aria-label="Order now: Salad mixed vinegar"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
                       <path
                         fill-rule="evenodd"
                         clip-rule="evenodd"
@@ -1660,11 +1833,11 @@
                       />
                     </svg>
                     <span class="sale-box__order--now">Order now</span>
-                  </div>
+                  </button>
                   <img
                     src="./images/Salad-menu.png"
                     class="sale-box__img"
-                    alt="Combo"
+                    alt="Salad mixed vinegar"
                   />
                 </div>
               </div>
@@ -1673,14 +1846,24 @@
               <div class="sale-box">
                 <div class="sale-box__content">
                   <h5 class="sale-box__head">House</h5>
-                  <h3 class="sale-box__title">chicken bugger</h3>
+                  <h3 class="sale-box__title">Chicken burger</h3>
                   <p class="sale-box__caption">fried chicken</p>
                   <div class="sale-box__price">
-                    <span class="sale-box__price--offer">8.3$</span>
-                    <span class="sale-box__price--now">6.3$</span>
+                    <span class="sale-box__price--offer">$8.30</span>
+                    <span class="sale-box__price--now">$5.39</span>
                   </div>
-                  <div class="sale-box__order">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <button
+                    type="button"
+                    class="sale-box__order"
+                    aria-label="Order now: Chicken burger"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
                       <path
                         fill-rule="evenodd"
                         clip-rule="evenodd"
@@ -1699,11 +1882,11 @@
                       />
                     </svg>
                     <span class="sale-box__order--now">Order now</span>
-                  </div>
+                  </button>
                   <img
                     src="./images/burger-menu.png"
                     class="sale-box__img sale-box__img--size"
-                    alt="Combo"
+                    alt="Chicken burger"
                   />
                 </div>
               </div>
@@ -1723,11 +1906,11 @@
             </div>
             <div class="news__content">
               <p class="news__haed">Exclusive offers and more</p>
-              <h3 class="news__title">MCDONALD’S MOBILE APP</h3>
+              <h3 class="news__title">MR.&nbsp;DONALD MOBILE APP</h3>
               <p class="news__description">
-                As a global No. 1 fast food brand, McDonald's wishes to bring
-                customers not only delicious and hygienic food of international
-                standards but also the best service experience.
+                As a global No. 1 fast food brand, Mr.&nbsp;Donald wishes to
+                bring customers not only delicious and hygienic food of
+                international standards but also the best service experience.
               </p>
               <div class="news__logo">
                 <a href="#"
@@ -1747,7 +1930,7 @@
         <div class="container">
           <div class="contact-content">
             <h3 class="contact-content__title">
-              FIND A FOODELI STORE NEAR YOU
+              FIND A MR.&nbsp;DONALD STORE NEAR YOU
             </h3>
             <p class="contact-content__caption">
               see the convenience store address with you most
@@ -1756,6 +1939,7 @@
               <input
                 type="text"
                 class="contact-box__input"
+                aria-label="Your location"
                 placeholder="Typing location"
               />
               <button type="submit" class="contact-box__buttom">
@@ -1784,7 +1968,7 @@
           <div class="footer-content-left">
             <div class="footer-about">
               <img src="./images/logo-header.png" alt="logo header" />
-            <h3 class="footer-about__text">Mc Donald’s</h3>
+              <h3 class="footer-about__text">Mr.&nbsp;Donald</h3>
             </div>
             <div class="footer-about__icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -1813,33 +1997,50 @@
               </svg>
             </div>
           </div>
-         <div class="footer-content-right">
-           <div class="footer-link">
-            <h4 class="footer-link__text">USEFUL LINKS</h4>
-            <ul class="footer-link-list">
-              <li class="footer-link-list__item">Homepage</li>
-              <li class="footer-link-list__item">Menu</li>
-              <li class="footer-link-list__item">Sale off</li>
-              <li class="footer-link-list__item">News</li>
-              <li class="footer-link-list__item">Contact</li>
-            </ul>
+          <div class="footer-content-right">
+            <div class="footer-link">
+              <h4 class="footer-link__text">USEFUL LINKS</h4>
+              <ul class="footer-link-list">
+                <li class="footer-link-list__item">Homepage</li>
+                <li class="footer-link-list__item">Menu</li>
+                <li class="footer-link-list__item">Sale off</li>
+                <li class="footer-link-list__item">News</li>
+                <li class="footer-link-list__item">Contact</li>
+              </ul>
+            </div>
+            <div class="footer-times">
+              <h4 class="footer-times__text">OPENING HOUR</h4>
+              <ul class="footer-times-list">
+                <li class="footer-times-list__item">
+                  Monday - Friday: 9:00 - 23:00h
+                </li>
+                <li class="footer-times-list__item">
+                  Saturday: 09:00 - 16:00h
+                </li>
+                <li class="footer-times-list__item">Sunday: 12:00 - 18:00h</li>
+              </ul>
+            </div>
           </div>
-          <div class="footer-times">
-            <h4 class="footer-times__text">OPENING HOUR</h4>
-            <ul class="footer-times-list">
-              <li class="footer-times-list__item">Monday - Friday:9:00 - 23:00h</li>
-              <li class="footer-times-list__item">Saturday:09:00 - 16:00h</li>
-              <li class="footer-times-list__item">Sunday:12:00 - 18:00h</li>
-          </div>
-         </div>
         </div>
 
-          <a href="#" class="icon__scroll">
-            <svg  fill="none" viewBox="0 0 24 24" width="28" height="28" stroke-width="1.6" stroke="currentColor" class="footer__icon">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" />
+        <a href="#" class="icon__scroll" aria-label="Back to top">
+          <svg
+            aria-hidden="true"
+            fill="none"
+            viewBox="0 0 24 24"
+            width="28"
+            height="28"
+            stroke-width="1.6"
+            stroke="currentColor"
+            class="footer__icon"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"
+            />
           </svg>
-          </a>
-
+        </a>
       </div>
     </footer>
     <div class="cover"></div>
